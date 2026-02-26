@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <base target="_blank">
+  <meta charset="UTF-8" />
+  <title>Elif Ekiz - Certificates</title>
+  <link rel="shortcut icon" type="image/png" href="assets/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+  <script type="text/javascript" src="js/jquery.particleground.js"></script>
+  <script type="text/javascript" src="js/demo.js"></script>
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: auto;
+      font-family: "Avenir", sans-serif;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    #particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background: #f5f5f5;
+    }
+
+    .content {
+      position: relative;
+      z-index: 10;
+      padding: 40px 20px;
+      text-align: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .header {
+      margin-bottom: 40px;
+    }
+
+    .header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .header p {
+      font-size: 1.2em;
+      color: #777;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 30px;
+      color: #333;
+      text-decoration: none;
+      font-size: 1em;
+      transition: color 0.3s;
+    }
+
+    .back-link:hover {
+      color: #575757;
+    }
+
+    .certificates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 20px 0;
+    }
+
+    .certificate-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+
+    .certificate-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .certificate-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 2px solid #f0f0f0;
+    }
+
+    .certificate-card .pdf-placeholder {
+      width: 100%;
+      height: 200px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4em;
+      color: white;
+      border-bottom: 2px solid #f0f0f0;
+    }
+
+    .certificate-info {
+      padding: 20px;
+    }
+
+    .certificate-info h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.1em;
+      color: #333;
+    }
+
+    .certificate-info .view-link {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 16px;
+      background-color: #333;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 0.9em;
+      transition: background-color 0.3s;
+    }
+
+    .certificate-info .view-link:hover {
+      background-color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .certificates-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .header h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="particles"></div>
+
+  <div class="content">
+    <a target="_self" href="index.html" class="back-link">
+      <i class="fa fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="header">
+      <h1>Certificates & Achievements</h1>
+      <p>Professional certifications and training completions</p>
+    </div>
+
+    <div class="certificates-grid">
+      <div class="certificate-card">
+        <img src="certificates/AWS Advanced Architecting.png" alt="AWS Advanced Architecting">
+        <div class="certificate-info">
+          <h3>Advanced Architecting on AWS</h3>
+          <a href="certificates/AWS Advanced Architecting.png" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/AWS Development.png" alt="AWS Development">
+        <div class="certificate-info">
+          <h3>Developing on AWS</h3>
+          <a href="certificates/AWS Development.png" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/AWS EKS.png" alt="AWS EKS">
+        <div class="certificate-info">
+          <h3>Running containers on AWS EKS</h3>
+          <a href="certificates/AWS EKS.png" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/AWS Migration.png" alt="AWS Migration">
+        <div class="certificate-info">
+          <h3>Migrating to AWS</h3>
+          <a href="certificates/AWS Migration.png" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/AWS-Architecting.png" alt="AWS Architecting">
+        <div class="certificate-info">
+          <h3>Architecting on AWS</h3>
+          <a href="certificates/AWS-Architecting.png" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>ElasticSearch Observability Fundamentals</h3>
+          <a href="certificates/Elastic Observability Fundamentals.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>ElasticSearch Observability Engineer</h3>
+          <a href="certificates/Elastic observability.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>ElasticSearch Web Crawler Fundamentals</h3>
+          <a href="certificates/Elastic web crawler.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>ElasticSearch Engineer</h3>
+          <a href="certificates/Elasticsearch Engineer.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>AI Solution Design Patterns</h3>
+          <a href="certificates/CertificateOfCompletion_AI Solution Design Patterns Data Model Training and Application Architectures.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>AIOps Foundations - Automating IT Operations</h3>
+          <a href="certificates/CertificateOfCompletion_AIOps Foundations Automating IT Operations using AI-2.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>AIOps Foundations</h3>
+          <a href="certificates/CertificateOfCompletion_AIOps Foundations Automating IT Operations using AI.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>Agentic AI Design Patterns</h3>
+          <a href="certificates/CertificateOfCompletion_Agentic AI Design Patterns for GenAI and Predictive AI.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>Applied AI for IT Operations (AIOps)</h3>
+          <a href="certificates/CertificateOfCompletion_Applied AI for IT Operations AIOps.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>End-to-End SQL Database Design</h3>
+          <a href="certificates/CertificateOfCompletion_EndtoEnd SQL Database Design and Optimization Project.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>Hands-On AI: Build a RAG Model</h3>
+          <a href="certificates/CertificateOfCompletion_HandsOn AI Build a RAG Model from Scratch with Open Source.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>LLM Evaluations and Grounding Techniques</h3>
+          <a href="certificates/CertificateOfCompletion_LLM Evaluations and Grounding Techniques.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>LLM Applications with LangChain and OpenAI</h3>
+          <a href="certificates/CertificateOfCompletion_Level up LLM applications development with LangChain and OpenAI.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/Hadoop.jpg" alt="Hadoop">
+        <div class="certificate-info">
+          <h3>Hadoop</h3>
+          <a href="certificates/Hadoop.jpg" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+
+      <div class="certificate-card">
+        <img src="certificates/CI:CD devops.jpg" alt="CI/CD DevOps">
+        <div class="certificate-info">
+          <h3>CI/CD DevOps</h3>
+          <a href="certificates/CI:CD devops.jpg" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <div class="pdf-placeholder">
+          <i class="fa fa-file-pdf"></i>
+        </div>
+        <div class="certificate-info">
+          <h3>CSC-T Certificate</h3>
+          <a href="certificates/CSC-T-20250415-088538.pdf" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/CXO 2020.jpeg" alt="CXO 2020">
+        <div class="certificate-info">
+          <h3>Turkcell CXO 2020</h3>
+          <a href="certificates/CXO 2020.jpeg" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+
+      <div class="certificate-card">
+        <img src="certificates/CXO 2021.jpeg" alt="CXO 2021">
+        <div class="certificate-info">
+          <h3>Turkcell CXO 2021</h3>
+          <a href="certificates/CXO 2021.jpeg" class="view-link" target="_blank">
+            <i class="fa fa-external-link-alt"></i> View Certificate
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
